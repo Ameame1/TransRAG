@@ -1,0 +1,16 @@
+# Local Python environments and build output
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+
+# Local configuration and organization keys
+.env
+.env.*
+!.env.example
+*.key.json
+*.pem
